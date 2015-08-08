@@ -28,12 +28,7 @@ $w->createSubtask([
 $w->createSubtask([
     'task_id' => 9876,
     'title' => 'Milk',
-    'completed' => true
-]);
-$w->createSubtask([
-    'task_id' => 9876,
-    'title' => 'Beef',
-    'completed' => false
+    'completed' => true // or false
 ]);
 
 $w->updateSubtask(5555, [
