@@ -26,10 +26,7 @@ $w->updateList(1234, [
 ]);
 
 $w->publishList(1234, [
-    'public' => true
-]);
-$w->publishList(1234, [
-    'public' => false
+    'public' => true // or false
 ]);
 
 $w->deleteList(1234);
