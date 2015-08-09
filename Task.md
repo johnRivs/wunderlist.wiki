@@ -17,7 +17,7 @@ $w->getTasks([
 ]);
 
 $w->getTasks([
-    'list_id' => 1234,
+    'list_id'   => 1234,
     'completed' => true
 ]);
 
@@ -25,7 +25,7 @@ $w->getTask(9876);
 
 $w->createTask([
     'list_id' => 1234,
-    'title' => 'Update the docs'
+    'title'   => 'Update the docs'
 ]);
 
 $w->updateTask(9876, [
