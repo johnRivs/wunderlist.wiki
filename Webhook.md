@@ -15,10 +15,10 @@ $w->getWebhooks([
 ]);
 
 $w->createWebhook([
-    'list_id' => 1234,
-    'url' => 'http://myapp.com',
+    'list_id'        => 1234,
+    'url'            => 'http://myapp.com',
     'processor_type' => 'generic',
-    'configuration' => ''
+    'configuration'  => ''
 ]);
 
 $w->deleteWebhook(1738);
